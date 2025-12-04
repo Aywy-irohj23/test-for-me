@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  /* Design system colors */
+  --color-primary: #01a1e3;
+  --color-yellow: #ffe300;
+  --color-magenta: #e60a80;
+  --color-dark: #2b2929;
+  --color-light-gray: #f2f2f2;
+  --color-white: #ffffff;
+}
+
+/* Custom styles */
+body {
+  margin: 0;
+  font-family: 'Roboto', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Font families */
+.font-heading {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+}
+
+.font-body {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.4;
+  letter-spacing: 0.1px;
+}
